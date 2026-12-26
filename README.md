@@ -7,6 +7,7 @@
 Building clean, deployed full-stack web applications and sharpening core computer science fundamentals.  
 Open to **Entry-Level Software Developer / Full-Stack** roles *(Pune, Mumbai, Bengaluru, Hyderabad, or Remote)*.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-poojagurjar03-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/poojagurjar03/)
 [![GitHub](https://img.shields.io/badge/GitHub-poojagurjar03-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poojagurjar03)
 [![WanderLust](https://img.shields.io/badge/Live-WanderLust-FF385C?style=for-the-badge&logo=airbnb&logoColor=white)](https://wanderlust-7xjh.onrender.com/listings)
 [![KiteFlow](https://img.shields.io/badge/Live-KiteFlow-387ED1?style=for-the-badge&logo=render&logoColor=white)](https://kiteflow.onrender.com/)
@@ -21,6 +22,7 @@ Open to **Entry-Level Software Developer / Full-Stack** roles *(Pune, Mumbai, Be
 - 🌱 Strengthening **Java DSA**, **DBMS**, **Operating Systems**, **Computer Networks**, and **System Design**.
 - ⚡ Focused on writing maintainable MVC backends, clean REST APIs, and responsive user interfaces.
 - 🎓 **Bachelor of Computer Science (BCS)** graduate from The New College, Kolhapur.
+- 📫 Let's connect on **[LinkedIn](https://www.linkedin.com/in/poojagurjar03/)**.
 
 ---
 
@@ -62,5 +64,5 @@ A multi-service stock trading and portfolio management monorepo (`frontend/`, `d
 ---
 
 <div align="center">
-  <i>Always learning, building, and shipping. Feel free to explore my repositories!</i>
+  <i>Always learning, building, and shipping. Feel free to explore my repositories or connect on <a href="https://www.linkedin.com/in/poojagurjar03/">LinkedIn</a>!</i>
 </div>
