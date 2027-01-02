@@ -28,17 +28,19 @@ Open to **Entry-Level Software Developer / Full-Stack** roles *(Pune, Mumbai, Be
 
 ### 🚀 Featured Projects
 
-#### 1. [WanderLust](https://wanderlust-7xjh.onrender.com/listings) — Full-Stack Accommodation Marketplace
+#### 1. [WanderLust](https://wanderlust-7xjh.onrender.com/listings) — Full-Stack Accommodation Marketplace ([Repo](https://github.com/poojagurjar03/WanderLust))
 An Airbnb-inspired booking platform supporting property discovery, interactive maps, user reviews, and conflict-free reservations.
 - **Booking & Conflict Prevention:** Interactive **Flatpickr** calendars with local-timezone-safe formatting (`toLocal`) that disable booked dates while keeping same-day check-out/check-in handovers open.
 - **Pricing & Dashboard:** Live night count and **18% GST** breakdown preview, plus a **My Bookings** dashboard for both guests and hosts with one-click `PATCH` cancellation.
 - **Stack:** `Node.js` `Express.js` `MongoDB Atlas` `Mongoose` `EJS` `Bootstrap 5` `Passport.js` `Joi` `Cloudinary` `Mapbox`
 
-#### 2. [KiteFlow](https://kiteflow.onrender.com/) — Stock Trading & Portfolio Dashboard
+#### 2. [KiteFlow](https://kiteflow.onrender.com/) — Stock Trading & Portfolio Dashboard ([Repo](https://github.com/poojagurjar03/KiteFlow))
 A multi-service stock trading and portfolio management monorepo (`frontend/`, `dashboard/`, and `backend/`) deployed on Render.
-- **Simulated Live Trading:** Real-time simulated **LTP ticks** with a **Live/Pause toggle**, automatic holdings updates on `/newOrder` with `ordersUpdated` refresh, and interactive portfolio charts (`VerticalGraph`).
-- **Testing & Validation:** Component testing with **Vitest** (`BuyActionWindow` & `GeneralContext`), environment-based API configuration, and **Joi** server-side validation on an MVC backend.
+- **Simulated Live Trading:** Real-time simulated **LTP ticks** with a **Live/Pause toggle**, user-scoped holdings/orders/positions, automatic holdings updates on `/newOrder` with `ordersUpdated` refresh, and interactive portfolio charts (`VerticalGraph`).
+- **Testing & Validation:** Component testing with **Vitest** (`BuyActionWindow`, `Hero`, `Navbar`, `OpenAccount`, `SupportBody`), environment-based API configuration, **Joi** server-side validation, and one-click **Demo Account** access.
 - **Stack:** `React` `Vite` `Material UI` `Node.js` `Express.js` `MongoDB Atlas` `JWT` `Joi` `Vitest`
+
+> *Note: Live demos are hosted on Render's free tier — please allow ~45 seconds for cold-start wake-up on the first load.*
 
 ---
 
@@ -47,19 +49,19 @@ A multi-service stock trading and portfolio management monorepo (`frontend/`, `d
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Java, JavaScript (ES6+), SQL, HTML5, CSS3 |
-| **Frontend** | React, Vite, Material UI, Bootstrap 5, Tailwind CSS, EJS |
+| **Frontend** | React, Vite, Material UI, Bootstrap 5, EJS |
 | **Backend & Auth** | Node.js, Express.js, REST APIs, MVC Architecture, Passport.js, JWT, Joi |
 | **Databases** | MongoDB Atlas, Mongoose, MySQL |
-| **Cloud & Tools** | Cloudinary, Mapbox, Render, Git, GitHub, VS Code, Vitest, Postman |
+| **Cloud & Tools** | Cloudinary, Mapbox, Render, Git, GitHub, VS Code, Vitest, Hopscotch |
 
 ---
 
 ### 📊 Quick Links
 
-| Project | Live Demo | Focus |
-| :--- | :--- | :--- |
-| **WanderLust** | [wanderlust-7xjh.onrender.com](https://wanderlust-7xjh.onrender.com/listings) | Booking system, date-overlap logic, GST pricing & maps |
-| **KiteFlow** | [kiteflow.onrender.com](https://kiteflow.onrender.com/) | Multi-service React monorepo, live LTP ticks & portfolio tracking |
+| Project | Source Code | Live Demo | Focus |
+| :--- | :--- | :--- | :--- |
+| **WanderLust** | [GitHub](https://github.com/poojagurjar03/WanderLust) | [wanderlust-7xjh.onrender.com](https://wanderlust-7xjh.onrender.com/listings) | Booking system, date-overlap logic, GST pricing & maps |
+| **KiteFlow** | [GitHub](https://github.com/poojagurjar03/KiteFlow) | [kiteflow.onrender.com](https://kiteflow.onrender.com/) | Multi-service React monorepo, live LTP ticks & portfolio tracking |
 
 ---
 
